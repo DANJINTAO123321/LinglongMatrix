@@ -2,8 +2,11 @@
   <Folder Name="/src/">
     <Project Path="src/LLMatrix.Contracts/LLMatrix.Contracts.csproj" />
     <Project Path="src/LLMatrix.Core/LLMatrix.Core.csproj" />
+    <Project Path="src/LLMatrix.Rag/LLMatrix.Rag.csproj" />
+    <Project Path="src/LLMatrix.Ui/LLMatrix.Ui.csproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/LLMatrix.Core.Tests/LLMatrix.Core.Tests.csproj" />
+    <Project Path="tests/LLMatrix.Ui.Demo/LLMatrix.Ui.Demo.csproj" />
   </Folder>
 </Solution>
