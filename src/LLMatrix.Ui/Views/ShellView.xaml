@@ -6,14 +6,25 @@
              xmlns:vm="clr-namespace:LLMatrix.Ui.ViewModels"
              mc:Ignorable="d" 
              d:DataContext="{d:DesignInstance Type=vm:ShellViewModel, IsDesignTimeCreatable=True}">
+    <UserControl.Resources>
+        <DataTemplate DataType="{x:Type vm:PlaceholderViewModel}">
+            <TextBlock Text="{Binding Message}" FontSize="14" Foreground="Gray"/>
+        </DataTemplate>
+    </UserControl.Resources>
     <Grid Background="White">
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto"/>
             <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
         </Grid.RowDefinitions>
         
         <TextBlock Text="{Binding Title}" FontSize="16" Margin="10" FontWeight="Bold"/>
         
         <ContentControl Grid.Row="1" Content="{Binding CurrentPanel}" Margin="10"/>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="10">
+            <Button Content="Home" Command="{Binding NavigateCommand}" CommandParameter="Home" Margin="5"/>
+            <Button Content="Settings" Command="{Binding NavigateCommand}" CommandParameter="Settings" Margin="5"/>
+        </StackPanel>
     </Grid>
 </UserControl>

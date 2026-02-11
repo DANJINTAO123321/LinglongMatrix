@@ -4,6 +4,7 @@
     <Project Path="src/LLMatrix.Core/LLMatrix.Core.csproj" />
     <Project Path="src/LLMatrix.Rag/LLMatrix.Rag.csproj" />
     <Project Path="src/LLMatrix.Ui/LLMatrix.Ui.csproj" />
+    <Project Path="src/LLMatrix.CadAdapter/LLMatrix.CadAdapter.csproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/LLMatrix.Core.Tests/LLMatrix.Core.Tests.csproj" />
