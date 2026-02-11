@@ -1,5 +1,9 @@
 <Solution>
   <Folder Name="/src/">
     <Project Path="src/LLMatrix.Contracts/LLMatrix.Contracts.csproj" />
+    <Project Path="src/LLMatrix.Core/LLMatrix.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/LLMatrix.Core.Tests/LLMatrix.Core.Tests.csproj" />
   </Folder>
 </Solution>
