@@ -1,1 +1,16 @@
 .vs/
+[Bb]in/
+[Oo]bj/
+[Dd]ebug*/
+[Rr]elease*/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+ipch/
+*.opendb
+*.opensdf
+*.sdf
+*.cachefile
+*.log
+*.tmp
