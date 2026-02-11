@@ -7,6 +7,7 @@
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/LLMatrix.Core.Tests/LLMatrix.Core.Tests.csproj" />
+    <Project Path="tests/LLMatrix.Rag.Tests/LLMatrix.Rag.Tests.csproj" />
     <Project Path="tests/LLMatrix.Ui.Demo/LLMatrix.Ui.Demo.csproj" />
   </Folder>
 </Solution>
