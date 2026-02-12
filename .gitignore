@@ -14,3 +14,5 @@ ipch/
 *.cachefile
 *.log
 *.tmp
+
+tools/Bundle/LLMatrix.bundle/Contents/

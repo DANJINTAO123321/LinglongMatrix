@@ -4,6 +4,7 @@ using Autodesk.AutoCAD.EditorInput;
 using System;
 using System.Reflection;
 using LLMatrix.CadAdapter.Commands;
+using LLMatrix.CadAdapter.UI;
 
 [assembly: ExtensionApplication(typeof(LLMatrix.CadAdapter.LlMatrixApp))]
 [assembly: CommandClass(typeof(LlMatrixCommands))]
@@ -16,11 +17,15 @@ namespace LLMatrix.CadAdapter
         {
             try
             {
+                // Init Ribbon
+                RibbonSetup.Initialize();
+
                 var doc = Application.DocumentManager.MdiActiveDocument;
                 if (doc != null)
                 {
                     var ed = doc.Editor;
                     ed.WriteMessage("\n[LLMATRIX] Initialize OK\n");
+                    ed.WriteMessage("\n[LLMATRIX] AutoLoad OK (CadAdapter)\n");
 
                     // Scan for commands in current assembly
                     var asm = Assembly.GetExecutingAssembly();

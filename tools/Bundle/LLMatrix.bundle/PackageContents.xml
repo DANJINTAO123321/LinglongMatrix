@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage SchemaVersion="1.0" AutodeskProduct="AutoCAD" ProductType="Application" Name="LLMatrix" AppVersion="1.0.0" Description="Linglong Matrix AutoCAD Plugin" Author="Linglong Matrix" Icon="./Resources/AppIcon.ico" Helpfile="./Help/index.html">
+  <CompanyDetails Name="Linglong Matrix" Phone="" Url="" Email="" />
+  <Components>
+    <RuntimeRequirements OS="Win64" Platform="AutoCAD*" SeriesMin="R24.0" SeriesMax="R26.2" />
+    <ComponentEntry AppName="LLMatrix" Version="1.0.0" ModuleName="./Contents/LLMatrix.CadAdapter.dll" AppDescription="Linglong Matrix Adapter" LoadOnCommandInvocation="True" LoadOnAutoCADStartup="True">
+      <Commands GroupName="LLMatrix">
+        <Command Local="LLMATRIX" Global="LLMATRIX" />
+      </Commands>
+    </ComponentEntry>
+  </Components>
+</ApplicationPackage>

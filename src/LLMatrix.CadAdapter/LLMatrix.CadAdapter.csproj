@@ -11,6 +11,12 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Reference Include="WindowsFormsIntegration" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="Microsoft.CSharp" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\LLMatrix.Contracts\LLMatrix.Contracts.csproj" />
     <ProjectReference Include="..\LLMatrix.Ui\LLMatrix.Ui.csproj" />
   </ItemGroup>
